@@ -1,0 +1,2330 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "username": "student001",
+      "full_name": "Rahul Kumar",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science",
+      "batch": 13,
+      "curr_semester_no": 4,
+      "category": "OBC",
+      "gender": "M"
+    },
+    {
+      "id": 2,
+      "username": "student002",
+      "full_name": "Priya Singh",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Mechanical Engineering",
+      "batch": 13,
+      "curr_semester_no": 3,
+      "category": "General",
+      "gender": "F"
+    },
+    {
+      "id": 3,
+      "username": "student003",
+      "full_name": "Arjun Patel",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Electrical Engineering",
+      "batch": 13,
+      "curr_semester_no": 2,
+      "category": "SC",
+      "gender": "M"
+    },
+    {
+      "id": 4,
+      "username": "PERSIST001",
+      "full_name": "Test User",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "CSE",
+      "batch": 2016,
+      "curr_semester_no": 1,
+      "category": "GEN",
+      "gender": "M"
+    },
+    {
+      "id": 5,
+      "username": "JEFF.SPENCE91",
+      "full_name": "Jeff Spence",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Electronics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 6,
+      "username": "JOHN.TERRELL54",
+      "full_name": "John Terrell",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Civil",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "M"
+    },
+    {
+      "id": 7,
+      "username": "KEVIN.VALDEZ83",
+      "full_name": "Kevin Valdez",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Electronics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 8,
+      "username": "JEANNE.LYONS78",
+      "full_name": "Jeanne Lyons",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Computer Science",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "F"
+    },
+    {
+      "id": 9,
+      "username": "SHAUN.ROBBINS92",
+      "full_name": "Shaun Robbins",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Physics",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "OTHER"
+    },
+    {
+      "id": 10,
+      "username": "BRITTANY.ANDERSON66",
+      "full_name": "Brittany Anderson",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Civil",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "M"
+    },
+    {
+      "id": 11,
+      "username": "DANIEL.NEAL40",
+      "full_name": "Daniel Neal",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Mechanical",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "F"
+    },
+    {
+      "id": 12,
+      "username": "SUZANNE.CRAIG77",
+      "full_name": "Suzanne Craig",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Computer Science",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "F"
+    },
+    {
+      "id": 13,
+      "username": "ALBERT.FERNANDEZ91",
+      "full_name": "Albert Fernandez",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Physics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 14,
+      "username": "JENNIFER.PARKS40",
+      "full_name": "Jennifer Parks",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Physics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "M"
+    },
+    {
+      "id": 15,
+      "username": "DIAMOND.ATKINSON56",
+      "full_name": "Diamond Atkinson",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "OTHER"
+    },
+    {
+      "id": 16,
+      "username": "KIMBERLY.DAY58",
+      "full_name": "Kimberly Day",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Electronics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 17,
+      "username": "JACQUELINE.DAVIS93",
+      "full_name": "Jacqueline Davis",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Mechanical",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "F"
+    },
+    {
+      "id": 18,
+      "username": "JASMINE.BARAJAS35",
+      "full_name": "Jasmine Barajas",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Electronics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "F"
+    },
+    {
+      "id": 19,
+      "username": "PAUL.CARROLL59",
+      "full_name": "Paul Carroll",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Computer Science",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "F"
+    },
+    {
+      "id": 20,
+      "username": "DANIEL.DELGADO45",
+      "full_name": "Daniel Delgado",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Civil",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "OTHER"
+    },
+    {
+      "id": 21,
+      "username": "KEVIN.WAGNER46",
+      "full_name": "Kevin Wagner",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Electronics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "F"
+    },
+    {
+      "id": 22,
+      "username": "RENEE.FIELDS57",
+      "full_name": "Renee Fields",
+      "user_type": "student",
+      "programme": "M.Sc",
+      "discipline": "Mechanical",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "M"
+    },
+    {
+      "id": 23,
+      "username": "JOHN.MCCALL78",
+      "full_name": "John Mccall",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Computer Science",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "OTHER"
+    },
+    {
+      "id": 24,
+      "username": "TAMARA.LEE16",
+      "full_name": "Tamara Lee",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Mechanical",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "F"
+    },
+    {
+      "id": 25,
+      "username": "PHILLIP.GARZA90",
+      "full_name": "Phillip Garza",
+      "user_type": "student",
+      "programme": "M.Sc",
+      "discipline": "Physics",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 26,
+      "username": "MELINDA.BUTLER63",
+      "full_name": "Melinda Butler",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Electronics",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "M"
+    },
+    {
+      "id": 27,
+      "username": "BILLY.FRAZIER80",
+      "full_name": "Billy Frazier",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Electronics",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "M"
+    },
+    {
+      "id": 28,
+      "username": "DAVID.REEVES47",
+      "full_name": "David Reeves",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Mechanical",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 29,
+      "username": "GORDON.BENTON53",
+      "full_name": "Gordon Benton",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Electronics",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "M"
+    },
+    {
+      "id": 30,
+      "username": "STEVE.MERCER61",
+      "full_name": "Steve Mercer",
+      "user_type": "student",
+      "programme": "M.Sc",
+      "discipline": "Mechanical",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "F"
+    },
+    {
+      "id": 31,
+      "username": "TRACY.GOMEZ70",
+      "full_name": "Tracy Gomez",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Physics",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "M"
+    },
+    {
+      "id": 32,
+      "username": "GARY.BRENNAN64",
+      "full_name": "Gary Brennan",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Mechanical",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "F"
+    },
+    {
+      "id": 33,
+      "username": "LESLIE.SMITH13",
+      "full_name": "Leslie Smith",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Physics",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "F"
+    },
+    {
+      "id": 34,
+      "username": "CHLOE.DRAKE52",
+      "full_name": "Chloe Drake",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Physics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "OTHER"
+    },
+    {
+      "id": 35,
+      "username": "RONALD.WHITE44",
+      "full_name": "Ronald White",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Physics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "M"
+    },
+    {
+      "id": 36,
+      "username": "GARY.BATES25",
+      "full_name": "Gary Bates",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Physics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "M"
+    },
+    {
+      "id": 37,
+      "username": "KELLY.LEE25",
+      "full_name": "Kelly Lee",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Computer Science",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "OTHER"
+    },
+    {
+      "id": 38,
+      "username": "ANGELA.FOLEY36",
+      "full_name": "Angela Foley",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Computer Science",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "M"
+    },
+    {
+      "id": 39,
+      "username": "SYDNEY.BARNES95",
+      "full_name": "Sydney Barnes",
+      "user_type": "student",
+      "programme": "M.Sc",
+      "discipline": "Computer Science",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "F"
+    },
+    {
+      "id": 40,
+      "username": "JOSHUA.JONES47",
+      "full_name": "Joshua Jones",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 41,
+      "username": "KEITH.MILLER14",
+      "full_name": "Keith Miller",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Civil",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "M"
+    },
+    {
+      "id": 42,
+      "username": "ASHLEY.STARK39",
+      "full_name": "Ashley Stark",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Electronics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "OTHER"
+    },
+    {
+      "id": 43,
+      "username": "ERICA.NGUYEN59",
+      "full_name": "Erica Nguyen",
+      "user_type": "student",
+      "programme": "M.Sc",
+      "discipline": "Physics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "M"
+    },
+    {
+      "id": 44,
+      "username": "PAUL.ALLEN22",
+      "full_name": "Paul Allen",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Civil",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 45,
+      "username": "MARY.SMITH80",
+      "full_name": "Mary Smith",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Mechanical",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "ST",
+      "gender": "OTHER"
+    },
+    {
+      "id": 46,
+      "username": "THOMAS.BAKER10",
+      "full_name": "Thomas Baker",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Mechanical",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 47,
+      "username": "ASHLEY.SIMPSON55",
+      "full_name": "Ashley Simpson",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Civil",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "F"
+    },
+    {
+      "id": 48,
+      "username": "JUDY.JACOBSON82",
+      "full_name": "Judy Jacobson",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Physics",
+      "batch": 2025,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 49,
+      "username": "LESLIE.RODRIGUEZ59",
+      "full_name": "Leslie Rodriguez",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Electronics",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "M"
+    },
+    {
+      "id": 50,
+      "username": "SUSAN.HOWARD58",
+      "full_name": "Susan Howard",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Physics",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "M"
+    },
+    {
+      "id": 51,
+      "username": "ALICIA.BROWN69",
+      "full_name": "Alicia Brown",
+      "user_type": "student",
+      "programme": "M.Tech",
+      "discipline": "Mechanical",
+      "batch": 2023,
+      "curr_semester_no": 1,
+      "category": "SC",
+      "gender": "F"
+    },
+    {
+      "id": 52,
+      "username": "JULIA.KIM99",
+      "full_name": "Julia Kim",
+      "user_type": "student",
+      "programme": "B.Sc",
+      "discipline": "Electronics",
+      "batch": 2026,
+      "curr_semester_no": 1,
+      "category": "GENERAL",
+      "gender": "OTHER"
+    },
+    {
+      "id": 53,
+      "username": "JOSE.ASHLEY55",
+      "full_name": "Jose Ashley",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Electronics",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "F"
+    },
+    {
+      "id": 54,
+      "username": "MICHAEL.STONE96",
+      "full_name": "Michael Stone",
+      "user_type": "student",
+      "programme": "PhD",
+      "discipline": "Mechanical",
+      "batch": 2024,
+      "curr_semester_no": 1,
+      "category": "OBC",
+      "gender": "OTHER"
+    },
+    {
+      "id": 55,
+      "username": "STU_SYNC_001",
+      "full_name": "Sync Student",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science and Engineering",
+      "batch": 2025,
+      "curr_semester_no": 2,
+      "category": "GEN",
+      "gender": "M"
+    },
+    {
+      "id": 57,
+      "username": "23B",
+      "full_name": "nik vi",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science and Engineering",
+      "batch": 2023,
+      "curr_semester_no": 6,
+      "category": "GEN",
+      "gender": "M"
+    },
+    {
+      "id": 58,
+      "username": "STU_MANUAL_002",
+      "full_name": "Nik Vi",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science and Engineering",
+      "batch": 2023,
+      "curr_semester_no": 6,
+      "category": "GEN",
+      "gender": "M"
+    },
+    {
+      "id": 58,
+      "username": "23BCS226",
+      "full_name": "saum mitra",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science and Engineering",
+      "batch": 2016,
+      "curr_semester_no": 20,
+      "category": "GEN",
+      "gender": "M"
+    },
+    {
+      "id": 59,
+      "username": "23BCS150",
+      "full_name": "bhujshsfc fef",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science and Engineering",
+      "batch": 2016,
+      "curr_semester_no": 20,
+      "category": "OBC",
+      "gender": "M"
+    },
+    {
+      "id": 61,
+      "username": "232434R",
+      "full_name": "Student User",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "CSE",
+      "batch": 2016,
+      "curr_semester_no": 20,
+      "category": "OBC",
+      "gender": "M"
+    }
+  ],
+  "faculty": [
+    {
+      "id": 1,
+      "username": "faculty001",
+      "full_name": "Dr. Rajesh Kumar",
+      "user_type": "faculty",
+      "department": "Computer Science and Engineering",
+      "designations": [
+        "Professor",
+        "Head of Department"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 2,
+      "username": "faculty002",
+      "full_name": "Dr. Meera Sharma",
+      "user_type": "faculty",
+      "department": "Mechanical Engineering",
+      "designations": [
+        "Associate Professor"
+      ],
+      "gender": "F"
+    },
+    {
+      "id": 3,
+      "username": "faculty003",
+      "full_name": "Dr. Sunil Verma",
+      "user_type": "faculty",
+      "department": "Electrical Engineering",
+      "designations": [
+        "Assistant Professor"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 4,
+      "username": "ftdtd",
+      "full_name": "hjbjkh bnvbn",
+      "user_type": "faculty",
+      "department": "Finance and Accounts",
+      "designations": [
+        "faculty"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 6,
+      "username": "sa",
+      "full_name": "c v",
+      "user_type": "faculty",
+      "department": "Establishment",
+      "designations": [
+        "faculty"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 7,
+      "username": "ssmkak",
+      "full_name": "hello world.py",
+      "user_type": "faculty",
+      "department": "Academics",
+      "designations": [
+        "deans"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 11,
+      "username": "SAMEER",
+      "full_name": "",
+      "user_type": "faculty",
+      "department": "CSE",
+      "designations": [
+        "Faculty"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 8,
+      "username": "saumitra",
+      "full_name": "saum itra",
+      "user_type": "faculty",
+      "department": "Computer Science and Engineering",
+      "designations": [
+        "faculty"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 10,
+      "username": "23BCS226",
+      "full_name": "",
+      "user_type": "faculty",
+      "department": "CSE",
+      "designations": [
+        "Faculty"
+      ],
+      "gender": "M"
+    },
+    {
+      "id": 10,
+      "username": "232434R",
+      "full_name": "",
+      "user_type": "faculty",
+      "department": "CSE",
+      "designations": [
+        "Faculty"
+      ],
+      "gender": "M"
+    }
+  ],
+  "staff": [
+    {
+      "id": 1,
+      "username": "staff001",
+      "full_name": "Ramesh Singh",
+      "user_type": "staff",
+      "gender": "M",
+      "designations": [
+        "Dealing Assistant"
+      ]
+    },
+    {
+      "id": 2,
+      "username": "staff002",
+      "full_name": "Kavita Desai",
+      "user_type": "staff",
+      "gender": "F",
+      "designations": [
+        "Support Staff"
+      ]
+    },
+    {
+      "id": 3,
+      "username": "staff003",
+      "full_name": "Anil Kumar",
+      "user_type": "staff",
+      "gender": "M",
+      "designations": [
+        "Technical Staff"
+      ]
+    },
+    {
+      "id": 4,
+      "username": "staff_sync_001",
+      "full_name": "Sync Staff",
+      "user_type": "staff",
+      "gender": "F",
+      "designations": [
+        "staffs"
+      ]
+    },
+    {
+      "id": 5,
+      "username": "sasa",
+      "full_name": "da sas",
+      "user_type": "staff",
+      "gender": "M",
+      "designations": [
+        "staffs"
+      ]
+    }
+  ],
+  "user_roles": {
+    "PERSIST001": [
+      "faculty"
+    ],
+    "RAHUL": [
+      "faculty"
+    ],
+    "HELLO": [
+      "director"
+    ],
+    "SAMEER": [
+      "faculty"
+    ],
+    "SAUM": [
+      "faculty"
+    ],
+    "STUDENT001": [
+      "student"
+    ],
+    "SAM": [
+      "faculty"
+    ]
+  },
+  "audit_logs": [
+    {
+      "id": 1,
+      "timestamp": "2026-04-19T08:09:22.882782+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-04-19T08:09:26.258579+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-04-19T08:09:26.421298+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-04-19T08:09:26.584488+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-04-19T08:09:26.739877+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-04-19T08:09:26.970066+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-04-19T08:11:13.216086+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "count": 0
+      }
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-04-19T08:19:06.367012+00:00",
+      "action": "role_status_changed",
+      "actor": "super_admin",
+      "target": "faculty",
+      "details": {
+        "is_active": true
+      }
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-04-19T08:19:06.370009+00:00",
+      "action": "api_post",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/roles/deactivate/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-04-19T08:22:09.733478+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty"
+      }
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-04-19T08:22:09.736477+00:00",
+      "action": "switch-active-role",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/roles/switch-active/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-04-19T08:22:31.423300+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-04-19T08:22:31.425304+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-04-19T08:23:28.410079+00:00",
+      "action": "add_individual_faculty",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/users/add-faculty/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-04-19T08:25:17.397274+00:00",
+      "action": "user_activation_change",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "is_active": true,
+        "updated_db": true
+      }
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-04-19T08:25:17.402283+00:00",
+      "action": "deactivate-user",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/users/deactivate/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-04-19T08:29:57.226526+00:00",
+      "action": "user_activation_change",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "is_active": true,
+        "updated_db": true
+      }
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-04-19T08:30:42.267264+00:00",
+      "action": "add_designation",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/create-role/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 19,
+      "timestamp": "2026-04-19T08:48:30.236651+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "active_role": "faculty",
+        "message_id": "ROLE-SWITCH-OK"
+      }
+    },
+    {
+      "id": 20,
+      "timestamp": "2026-04-19T08:57:06.675621+00:00",
+      "action": "bulk_operation",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "operation": "archive",
+        "requested": 1,
+        "eligible": 1,
+        "success": 1,
+        "failed": 0,
+        "skipped": 0,
+        "batch_size": 25
+      }
+    },
+    {
+      "id": 21,
+      "timestamp": "2026-04-19T09:11:35.328098+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 1,
+        "requested_role": "director",
+        "severity": "critical",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 22,
+      "timestamp": "2026-04-19T09:11:35.353406+00:00",
+      "action": "emergency_access_approved",
+      "actor": "director_user",
+      "target": "sameer",
+      "details": {
+        "session_id": 1,
+        "requested_role": "director",
+        "expires_at": "2026-04-19T09:16:35.334249+00:00",
+        "enhanced_logging": true,
+        "message_id": "EMERGENCY-ACCESS-GRANTED"
+      }
+    },
+    {
+      "id": 23,
+      "timestamp": "2026-04-19T09:11:35.368738+00:00",
+      "action": "emergency_access_auto_revoked",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 1,
+        "requested_role": "director",
+        "message_id": "EMERGENCY-AUTO-REVOKED"
+      }
+    },
+    {
+      "id": 24,
+      "timestamp": "2026-04-19T09:13:07.593646+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 2,
+        "requested_role": "director",
+        "severity": "urgent",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 25,
+      "timestamp": "2026-04-19T09:13:07.618700+00:00",
+      "action": "emergency_access_approved",
+      "actor": "cto_user",
+      "target": "sameer",
+      "details": {
+        "session_id": 2,
+        "requested_role": "director",
+        "expires_at": "2026-04-19T09:18:07.599401+00:00",
+        "enhanced_logging": true,
+        "message_id": "EMERGENCY-ACCESS-GRANTED"
+      }
+    },
+    {
+      "id": 26,
+      "timestamp": "2026-04-19T09:13:07.626596+00:00",
+      "action": "add_designation",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/create-role/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 27,
+      "timestamp": "2026-04-19T09:13:40.709526+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "student001",
+      "details": {
+        "session_id": 3,
+        "requested_role": "student",
+        "severity": "critical",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 28,
+      "timestamp": "2026-04-19T09:13:40.726885+00:00",
+      "action": "emergency_access_approved",
+      "actor": "cto_user",
+      "target": "student001",
+      "details": {
+        "session_id": 3,
+        "requested_role": "student",
+        "expires_at": "2026-04-19T09:18:40.716816+00:00",
+        "enhanced_logging": true,
+        "message_id": "EMERGENCY-ACCESS-GRANTED"
+      }
+    },
+    {
+      "id": 29,
+      "timestamp": "2026-04-19T09:13:40.736643+00:00",
+      "action": "add_designation",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/create-role/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 30,
+      "timestamp": "2026-04-19T09:14:02.374850+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "staff001",
+      "details": {
+        "session_id": 4,
+        "requested_role": "staffs",
+        "severity": "critical",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 31,
+      "timestamp": "2026-04-19T09:14:02.391482+00:00",
+      "action": "emergency_access_approved",
+      "actor": "cto_user",
+      "target": "staff001",
+      "details": {
+        "session_id": 4,
+        "requested_role": "staffs",
+        "expires_at": "2026-04-19T09:19:02.380950+00:00",
+        "enhanced_logging": true,
+        "message_id": "EMERGENCY-ACCESS-GRANTED"
+      }
+    },
+    {
+      "id": 32,
+      "timestamp": "2026-04-19T09:20:03.128571+00:00",
+      "action": "emergency_access_auto_revoked",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 2,
+        "requested_role": "director",
+        "message_id": "EMERGENCY-AUTO-REVOKED"
+      }
+    },
+    {
+      "id": 33,
+      "timestamp": "2026-04-19T09:20:03.133255+00:00",
+      "action": "emergency_access_auto_revoked",
+      "actor": "super_admin",
+      "target": "student001",
+      "details": {
+        "session_id": 3,
+        "requested_role": "student",
+        "message_id": "EMERGENCY-AUTO-REVOKED"
+      }
+    },
+    {
+      "id": 34,
+      "timestamp": "2026-04-19T09:20:03.139512+00:00",
+      "action": "emergency_access_auto_revoked",
+      "actor": "super_admin",
+      "target": "staff001",
+      "details": {
+        "session_id": 4,
+        "requested_role": "staffs",
+        "message_id": "EMERGENCY-AUTO-REVOKED"
+      }
+    },
+    {
+      "id": 35,
+      "timestamp": "2026-04-19T09:22:06.649171+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 5,
+        "requested_role": "hod",
+        "severity": "critical",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 36,
+      "timestamp": "2026-04-19T09:22:17.689545+00:00",
+      "action": "emergency_access_approved",
+      "actor": "Emergency Approver",
+      "target": "sameer",
+      "details": {
+        "session_id": 5,
+        "requested_role": "hod",
+        "expires_at": "2026-04-19T10:22:17.672023+00:00",
+        "enhanced_logging": true,
+        "message_id": "EMERGENCY-ACCESS-GRANTED"
+      }
+    },
+    {
+      "id": 37,
+      "timestamp": "2026-04-19T09:22:22.042464+00:00",
+      "action": "emergency_access_revoked",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 5,
+        "revoke_reason": "manual_revoke",
+        "message_id": "EMERGENCY-ACCESS-REVOKED"
+      }
+    },
+    {
+      "id": 38,
+      "timestamp": "2026-04-19T09:25:31.484406+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-04-19T09:25:31.485407+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-04-19T09:25:32.829148+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-04-19T09:25:32.833962+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-04-19T09:25:42.625170+00:00",
+      "action": "reset-password",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/users/reset_password/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-04-19T09:35:20.701745+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "sameer",
+      "details": {
+        "session_id": 6,
+        "requested_role": "hod",
+        "severity": "urgent",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-04-19T09:37:35.478133+00:00",
+      "action": "role_switched",
+      "actor": "super_admin",
+      "target": "rahul",
+      "details": {
+        "active_role": "faculty",
+        "message_id": "ROLE-SWITCH-OK"
+      }
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-04-19T09:47:51.450714+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 7,
+        "root_departments": 7,
+        "assigned_hods": 0
+      }
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-04-19T09:48:20.172007+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 7,
+        "root_departments": 7,
+        "assigned_hods": 0
+      }
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-04-19T09:49:35.260969+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 7,
+        "root_departments": 7,
+        "assigned_hods": 1
+      }
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-04-19T10:03:26.713486+00:00",
+      "action": "modify_moduleaccess",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/modify-roleaccess/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-04-19T10:15:53.550330+00:00",
+      "action": "role_access_updated_fallback",
+      "actor": "admin",
+      "target": "student",
+      "details": {
+        "message_id": "ROLE-ACCESS-UPDATED"
+      }
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-04-19T10:15:53.556996+00:00",
+      "action": "modify_moduleaccess",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/modify-roleaccess/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-04-19T10:20:11.018293+00:00",
+      "action": "role_update_fallback",
+      "actor": "qa-check",
+      "target": "student001",
+      "details": {
+        "roles": [
+          "faculty"
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-04-19T10:20:26.140592+00:00",
+      "action": "role_update_fallback",
+      "actor": "qa-check",
+      "target": "student001",
+      "details": {
+        "roles": [
+          "student"
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-04-19T10:21:21.290552+00:00",
+      "action": "role_access_updated_fallback",
+      "actor": "admin",
+      "target": "staffs",
+      "details": {
+        "message_id": "ROLE-ACCESS-UPDATED"
+      }
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-04-19T10:21:21.300973+00:00",
+      "action": "modify_moduleaccess",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/modify-roleaccess/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-04-19T10:21:44.260840+00:00",
+      "action": "role_access_updated_fallback",
+      "actor": "admin",
+      "target": "student",
+      "details": {
+        "message_id": "ROLE-ACCESS-UPDATED"
+      }
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-04-19T10:21:44.309891+00:00",
+      "action": "modify_moduleaccess",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/modify-roleaccess/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-04-19T10:45:33.173623+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "smoke-test",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 8,
+        "root_departments": 8,
+        "assigned_hods": 1
+      }
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-04-19T10:45:33.216315+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "smoke-test",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 7,
+        "root_departments": 7,
+        "assigned_hods": 1
+      }
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-04-19T10:47:51.382941+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 8,
+        "root_departments": 7,
+        "assigned_hods": 2
+      }
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-04-19T10:54:36.571243+00:00",
+      "action": "add_individual_student",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/users/add-student/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-04-19T10:55:28.360916+00:00",
+      "action": "add_individual_student",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/users/add-student/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-04-19T10:56:05.544420+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-04-19T10:56:05.545420+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-04-19T10:56:33.054648+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-04-19T10:56:33.056650+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-04-19T10:57:42.723530+00:00",
+      "action": "emergency_access_requested",
+      "actor": "super_admin",
+      "target": "sam",
+      "details": {
+        "session_id": 7,
+        "requested_role": "hod",
+        "severity": "critical",
+        "message_id": "EMERGENCY-REQUEST-RECORDED"
+      }
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-04-19T11:02:05.618221+00:00",
+      "action": "role_update_fallback",
+      "actor": "admin",
+      "target": "sameer",
+      "details": {
+        "roles": [
+          "hods"
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-04-19T11:03:44.456750+00:00",
+      "action": "role_created_fallback",
+      "actor": "admin",
+      "target": "taaa",
+      "details": {
+        "message_id": "ROLE-CREATED"
+      }
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-04-19T11:03:44.465285+00:00",
+      "action": "add_designation",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/create-role/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-04-19T11:04:19.908132+00:00",
+      "action": "role_access_updated_fallback",
+      "actor": "admin",
+      "target": "taaa",
+      "details": {
+        "message_id": "ROLE-ACCESS-UPDATED"
+      }
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-04-19T11:04:19.917982+00:00",
+      "action": "modify_moduleaccess",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/modify-roleaccess/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-04-19T11:04:47.296449+00:00",
+      "action": "role_access_updated_fallback",
+      "actor": "admin",
+      "target": "deans",
+      "details": {
+        "message_id": "ROLE-ACCESS-UPDATED"
+      }
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-04-19T11:04:47.306144+00:00",
+      "action": "modify_moduleaccess",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/modify-roleaccess/",
+        "method": "PUT",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-04-19T11:12:18.332943+00:00",
+      "action": "bulk-import-users",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/users/import/",
+        "method": "POST",
+        "status": 201,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-04-19T11:13:19.950437+00:00",
+      "action": "bulk_operation",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "operation": "archive",
+        "requested": 2,
+        "eligible": 1,
+        "success": 1,
+        "failed": 0,
+        "skipped": 1,
+        "batch_size": 25
+      }
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-04-19T11:14:42.128069+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 8,
+        "root_departments": 7,
+        "assigned_hods": 2
+      }
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-04-19T11:16:27.912955+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 8,
+        "root_departments": 7,
+        "assigned_hods": 2
+      }
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-04-19T11:16:57.728883+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-04-19T11:16:57.730877+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-04-19T11:21:16.309316+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 81,
+      "timestamp": "2026-04-19T11:21:16.309316+00:00",
+      "action": "get_category_designations",
+      "actor": "system",
+      "target": "",
+      "details": {
+        "path": "/api/view-designations/",
+        "method": "POST",
+        "status": 200,
+        "query": {},
+        "route_kwargs": {},
+        "payload": {}
+      }
+    },
+    {
+      "id": 82,
+      "timestamp": "2026-04-19T12:09:06.909587+00:00",
+      "action": "department_hierarchy_updated",
+      "actor": "super_admin",
+      "target": "",
+      "details": {
+        "message_id": "SA-AUDIT-007",
+        "total_departments": 9,
+        "root_departments": 7,
+        "assigned_hods": 2
+      }
+    },
+    {
+      "id": 83,
+      "timestamp": "2026-04-19T12:54:58.598341+00:00",
+      "action": "role_update_fallback",
+      "actor": "admin",
+      "target": "sameer",
+      "details": {
+        "roles": [
+          "faculty"
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "timestamp": "2026-04-19T12:55:06.226255+00:00",
+      "action": "role_update_fallback",
+      "actor": "admin",
+      "target": "sameer",
+      "details": {
+        "roles": [
+          "faculty"
+        ]
+      }
+    }
+  ],
+  "archived_users": [
+    {
+      "id": 1,
+      "username": "student001",
+      "full_name": "Rahul Kumar",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Computer Science",
+      "batch": 13,
+      "curr_semester_no": 4,
+      "category": "OBC",
+      "gender": "M",
+      "archive_type": "archived",
+      "archived_at": "2026-04-19T08:57:06.665224+00:00"
+    },
+    {
+      "id": 2,
+      "username": "student002",
+      "full_name": "Priya Singh",
+      "user_type": "student",
+      "programme": "B.Tech",
+      "discipline": "Mechanical Engineering",
+      "batch": 13,
+      "curr_semester_no": 3,
+      "category": "General",
+      "gender": "F",
+      "archive_type": "archived",
+      "archived_at": "2026-04-19T11:13:19.934681+00:00"
+    },
+    {
+      "username": "sameer",
+      "full_name": "",
+      "user_type": "faculty",
+      "archive_type": "inactive",
+      "archived_at": "2026-04-20T09:57:41.203445+00:00"
+    }
+  ],
+  "department_hierarchy": {
+    "version": 1,
+    "nodes": [
+      {
+        "id": "26",
+        "name": "Finance and Accounts",
+        "parent_id": null,
+        "hod_username": "saumitra",
+        "member_usernames": [
+          "SAMEER"
+        ],
+        "description": ""
+      },
+      {
+        "id": "27",
+        "name": "Establishment",
+        "parent_id": null,
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "28",
+        "name": "Academics",
+        "parent_id": null,
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "29",
+        "name": "Computer Science and Engineering",
+        "parent_id": null,
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "30",
+        "name": "Electrical Engineering",
+        "parent_id": null,
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "31",
+        "name": "Mechanical Engineering",
+        "parent_id": null,
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "32",
+        "name": "Smart Manufacturing",
+        "parent_id": null,
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "dept-1776595655668-hh2e8",
+        "name": "bscc",
+        "parent_id": "26",
+        "hod_username": "student001",
+        "member_usernames": [],
+        "description": ""
+      },
+      {
+        "id": "dept-1776600534357-0z7qs",
+        "name": "civil",
+        "parent_id": "28",
+        "hod_username": "",
+        "member_usernames": [],
+        "description": ""
+      }
+    ],
+    "metadata": {
+      "source": "manual-tree-editor",
+      "updated_at": "2026-04-19T12:09:06.894063+00:00",
+      "updated_by": "super_admin"
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "total_departments": 9,
+      "root_departments": 7,
+      "assigned_hods": 2
+    }
+  },
+  "active_roles": {
+    "SAMEER": "faculty",
+    "STUDENT001": "student",
+    "STAFF001": "staffs",
+    "RAHUL": "faculty"
+  },
+  "role_status": {
+    "faculty": true
+  },
+  "emergency_sessions": [
+    {
+      "id": 1,
+      "username": "sameer",
+      "requested_role": "director",
+      "reason": "critical outage recovery",
+      "emergency_type": "system_failure",
+      "severity": "critical",
+      "incident_ref": "INC-UC022-01",
+      "requested_by": "super_admin",
+      "status": "expired",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "faculty",
+      "requested_at": "2026-04-19T09:11:35.323708+00:00",
+      "approved_at": "2026-04-19T09:11:35.334249+00:00",
+      "approved_by": "director_user",
+      "authorization_code": "778899",
+      "ttl_minutes": 5,
+      "expires_at": "2026-04-19T09:10:35.360234+00:00",
+      "revoked_at": "2026-04-19T09:11:35.365715+00:00",
+      "revoke_reason": "automatic_ttl_expiry",
+      "approval_notes": "verified emergency"
+    },
+    {
+      "id": 2,
+      "username": "sameer",
+      "requested_role": "director",
+      "reason": "temporary emergency ops",
+      "emergency_type": "critical_incident",
+      "severity": "urgent",
+      "incident_ref": "INC-UC022-02",
+      "requested_by": "super_admin",
+      "status": "expired",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "faculty",
+      "requested_at": "2026-04-19T09:13:07.590548+00:00",
+      "approved_at": "2026-04-19T09:13:07.599401+00:00",
+      "approved_by": "cto_user",
+      "authorization_code": "990011",
+      "ttl_minutes": 5,
+      "expires_at": "2026-04-19T09:18:07.599401+00:00",
+      "revoked_at": "2026-04-19T09:20:03.123563+00:00",
+      "revoke_reason": "automatic_ttl_expiry",
+      "approval_notes": "approved for recovery"
+    },
+    {
+      "id": 3,
+      "username": "student001",
+      "requested_role": "student",
+      "reason": "critical service repair",
+      "emergency_type": "system_failure",
+      "severity": "critical",
+      "incident_ref": "INC-UC022-03",
+      "requested_by": "super_admin",
+      "status": "expired",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "",
+      "requested_at": "2026-04-19T09:13:40.705527+00:00",
+      "approved_at": "2026-04-19T09:13:40.716816+00:00",
+      "approved_by": "cto_user",
+      "authorization_code": "112233",
+      "ttl_minutes": 5,
+      "expires_at": "2026-04-19T09:18:40.716816+00:00",
+      "revoked_at": "2026-04-19T09:20:03.123563+00:00",
+      "revoke_reason": "automatic_ttl_expiry",
+      "approval_notes": "approved"
+    },
+    {
+      "id": 4,
+      "username": "staff001",
+      "requested_role": "staffs",
+      "reason": "critical ops",
+      "emergency_type": "system_failure",
+      "severity": "critical",
+      "incident_ref": "INC-UC022-04",
+      "requested_by": "super_admin",
+      "status": "expired",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "",
+      "requested_at": "2026-04-19T09:14:02.369767+00:00",
+      "approved_at": "2026-04-19T09:14:02.380950+00:00",
+      "approved_by": "cto_user",
+      "authorization_code": "332211",
+      "ttl_minutes": 5,
+      "expires_at": "2026-04-19T09:19:02.380950+00:00",
+      "revoked_at": "2026-04-19T09:20:03.123563+00:00",
+      "revoke_reason": "automatic_ttl_expiry",
+      "approval_notes": "approved"
+    },
+    {
+      "id": 5,
+      "username": "sameer",
+      "requested_role": "hod",
+      "reason": "for some `fun",
+      "emergency_type": "critical_incident",
+      "severity": "critical",
+      "incident_ref": "",
+      "requested_by": "super_admin",
+      "status": "revoked",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "faculty",
+      "requested_at": "2026-04-19T09:22:06.644168+00:00",
+      "approved_at": "2026-04-19T09:22:17.672023+00:00",
+      "approved_by": "Emergency Approver",
+      "authorization_code": "124",
+      "ttl_minutes": 60,
+      "expires_at": "2026-04-19T10:22:17.672023+00:00",
+      "revoked_at": "2026-04-19T09:22:22.036313+00:00",
+      "revoke_reason": "manual_revoke",
+      "approval_notes": "yes"
+    },
+    {
+      "id": 6,
+      "username": "sameer",
+      "requested_role": "hod",
+      "reason": "for fun",
+      "emergency_type": "critical_incident",
+      "severity": "urgent",
+      "incident_ref": "student wants fun",
+      "requested_by": "super_admin",
+      "status": "pending_authorization",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "faculty",
+      "requested_at": "2026-04-19T09:35:20.692209+00:00",
+      "approved_at": null,
+      "approved_by": null,
+      "authorization_code": null,
+      "ttl_minutes": 60,
+      "expires_at": null,
+      "revoked_at": null,
+      "revoke_reason": null
+    },
+    {
+      "id": 7,
+      "username": "sam",
+      "requested_role": "hod",
+      "reason": "dsdas",
+      "emergency_type": "critical_incident",
+      "severity": "critical",
+      "incident_ref": "ffss",
+      "requested_by": "super_admin",
+      "status": "pending_authorization",
+      "verification_status": "verified",
+      "verification_notes": "Emergency preconditions validated",
+      "procedures_activated": true,
+      "authorization_available": true,
+      "previous_role": "",
+      "requested_at": "2026-04-19T10:57:42.717099+00:00",
+      "approved_at": null,
+      "approved_by": null,
+      "authorization_code": null,
+      "ttl_minutes": 60,
+      "expires_at": null,
+      "revoked_at": null,
+      "revoke_reason": null
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+username,first_name,last_name,sex,category,father_name,mother_name,batch,programme,title,dob,address,phone_no,department
+ROLLTEST001,Rahul,Kumar,M,OBC,Ram Kumar,Priya Sharma,2016,B.Tech,Mr.,01-01-2003,New Delhi,9876543210,CSE
+ROLLTEST002,Priya,Singh,F,General,Rajesh Singh,Meera Singh,2016,B.Tech,Ms.,05-03-2003,Mumbai,9876543211,CSE
+ROLLTEST003,Arjun,Patel,M,SC,Vijay Patel,Sunita Patel,2016,B.Tech,Mr.,10-05-2003,Bangalore,9876543212,ECE
+
